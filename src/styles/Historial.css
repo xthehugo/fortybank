@@ -1,0 +1,147 @@
+/*
+====================================
+  HISTORIAL.CSS (ESTILO TABLA)
+====================================
+*/
+
+.historial-container {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px var(--shadow);
+}
+
+.historial-container h3 {
+    color: var(--brand-primary);
+    border-left: 4px solid var(--brand-secondary);
+    padding-left: 10px;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.historial-table {
+    width: 100%;
+    border-collapse: separate; /* Permite bordes redondeados */
+    border-spacing: 0;
+    margin-bottom: 2rem;
+    overflow: hidden; /* Para contener los bordes redondeados */
+    border-radius: 8px;
+}
+
+.historial-table thead {
+    background: var(--bg-secondary); /* Fondo claro para el encabezado */
+}
+
+.historial-table th {
+    text-align: left;
+    padding: 1rem;
+    font-weight: 700;
+    color: var(--brand-primary);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.historial-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.historial-table tr:hover {
+    background: var(--bg-secondary);
+}
+
+/* Estilo para la última fila de la tabla */
+.historial-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* Botón de Actualizar */
+.historial-container button {
+    padding: 0.75rem 1.5rem;
+    background: var(--brand-secondary);
+    color: var(--brand-primary);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s;
+}
+
+.historial-container button:hover:not(:disabled) {
+    background: #e0ac0a;
+}
+
+/* ========== RESPONSIVE ========== */
+
+/* TABLETS (768px y menos) */
+@media (max-width: 768px) {
+    .historial-container {
+        padding: 1.5rem;
+        overflow-x: auto;
+    }
+    
+    .historial-container h3 {
+        font-size: 1.2rem;
+    }
+    
+    .historial-table {
+        min-width: 600px;
+    }
+    
+    .historial-table th,
+    .historial-table td {
+        padding: 0.85rem;
+        font-size: 0.9rem;
+    }
+    
+    .historial-table th {
+        font-size: 0.85rem;
+    }
+    
+    .historial-container button {
+        padding: 0.65rem 1.25rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* MÓVILES (480px y menos) */
+@media (max-width: 480px) {
+    .historial-container {
+        padding: 1.25rem;
+        border-radius: 10px;
+    }
+    
+    .historial-container h3 {
+        font-size: 1.1rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .historial-table {
+        min-width: 550px;
+        font-size: 0.85rem;
+    }
+    
+    .historial-table th,
+    .historial-table td {
+        padding: 0.7rem;
+        font-size: 0.85rem;
+    }
+    
+    .historial-table th {
+        font-size: 0.8rem;
+    }
+    
+    .historial-container button {
+        padding: 0.6rem 1rem;
+        font-size: 0.85rem;
+        width: 100%;
+    }
+    
+    /* Mensaje si no hay movimientos */
+    .historial-container p {
+        font-size: 0.9rem;
+    }
+}

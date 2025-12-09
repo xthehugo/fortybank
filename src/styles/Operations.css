@@ -1,0 +1,251 @@
+/*
+====================================
+  OPERATIONS.CSS (ESTILO FORMULARIOS)
+====================================
+*/
+
+.operation-form {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: 12px; /* Bordes suaves */
+    box-shadow: 0 5px 15px var(--shadow);
+    max-width: 600px; /* Límite de ancho para que no se vea estirado */
+    margin: 0 auto;
+}
+
+.operation-form h3 {
+    color: var(--brand-primary);
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 0.5rem;
+}
+
+.operation-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem; /* Más espacio entre campos */
+}
+
+/* Estilo de todos los campos de entrada */
+.operation-form input,
+.operation-form select,
+.operation-form textarea {
+    padding: 1rem;
+    border: 1px solid var(--border-color); /* Borde suave */
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-primary);
+    transition: all 0.3s;
+    background: var(--bg-secondary);
+}
+
+.operation-form input::placeholder,
+.operation-form textarea::placeholder {
+    color: var(--text-light);
+}
+
+.operation-form input:focus,
+.operation-form select:focus,
+.operation-form textarea:focus {
+    outline: none;
+    border-color: var(--brand-primary); /* Borde azul al enfocar */
+    box-shadow: 0 0 0 4px rgba(0, 77, 153, 0.1); /* Sombra de enfoque sutil */
+    background: var(--bg-card);
+}
+
+/* Estilo del botón de envío (Depositar, Retirar, Transferir) */
+.operation-form button {
+    padding: 1rem;
+    background: var(--brand-primary); /* Botón principal azul */
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(0, 77, 153, 0.3);
+    transition: all 0.3s;
+}
+
+.operation-form button:hover:not(:disabled) {
+    background: #003a7a;
+    box-shadow: 0 6px 15px rgba(0, 77, 153, 0.4);
+}
+
+.operation-form button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* MENSAJES DE ESTADO */
+.success-message {
+    padding: 1rem;
+    background: #e6ffed; /* Verde muy claro */
+    color: #155724; /* Texto verde oscuro */
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.error-message {
+    padding: 1rem;
+    background: #f8d7da; /* Rojo muy claro */
+    color: #721c24; /* Texto rojo oscuro */
+    border: 1px solid #f5c6cb;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* Responsive para formularios */
+@media (max-width: 600px) {
+    .operation-form {
+        padding: 1.5rem;
+    }
+}
+
+.moneda-selector {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.moneda-selector button {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--brand-primary);
+    border-radius: 8px;
+    background: var(--bg-card);
+    color: var(--brand-primary);
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.moneda-selector button.active {
+    background: var(--brand-primary);
+    color: white;
+}
+
+.moneda-selector button:hover {
+    background: #003a7a;
+    color: white;
+}
+
+.modo-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.modo-buttons button {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--brand-primary);
+    border-radius: 8px;
+    background: var(--bg-card);
+    color: var(--brand-primary);
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.modo-buttons button.active {
+    background: var(--brand-primary);
+    color: white;
+}
+
+.modo-buttons button:hover {
+    background: #003a7a;
+    color: white;
+}
+
+/* ========== RESPONSIVE ========== */
+
+/* TABLETS (768px y menos) */
+@media (max-width: 768px) {
+    .operation-form {
+        max-width: 100%;
+        padding: 1.5rem;
+    }
+    
+    .operation-form h3 {
+        font-size: 1.3rem;
+    }
+    
+    .operation-form input,
+    .operation-form select,
+    .operation-form textarea {
+        padding: 0.85rem;
+        font-size: 0.95rem;
+    }
+    
+    .operation-form button {
+        padding: 0.85rem;
+        font-size: 0.95rem;
+    }
+    
+    .moneda-selector,
+    .modo-buttons {
+        flex-wrap: wrap;
+    }
+    
+    .moneda-selector button,
+    .modo-buttons button {
+        flex: 1 1 45%;
+        padding: 0.65rem 0.85rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* MÓVILES (480px y menos) */
+@media (max-width: 480px) {
+    .operation-form {
+        padding: 1.25rem;
+        border-radius: 10px;
+    }
+    
+    .operation-form h3 {
+        font-size: 1.2rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .operation-form form {
+        gap: 1rem;
+    }
+    
+    .operation-form input,
+    .operation-form select,
+    .operation-form textarea {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+        border-radius: 6px;
+    }
+    
+    .operation-form button {
+        padding: 0.85rem;
+        font-size: 0.9rem;
+        border-radius: 20px;
+    }
+    
+    .moneda-selector,
+    .modo-buttons {
+        gap: 0.4rem;
+    }
+    
+    .moneda-selector button,
+    .modo-buttons button {
+        flex: 1 1 100%;
+        padding: 0.6rem;
+        font-size: 0.85rem;
+    }
+    
+    .success-message,
+    .error-message {
+        padding: 0.85rem;
+        font-size: 0.9rem;
+    }
+}

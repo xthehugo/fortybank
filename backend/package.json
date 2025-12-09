@@ -1,0 +1,23 @@
+{
+  "name": "fortybank-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend para Fortybank con Node.js y Express",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "bcrypt": "^5.1.1",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "eslint": "^8.54.0"
+  }
+}

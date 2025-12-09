@@ -1,0 +1,342 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--brand-gradient-start) 0%, var(--brand-gradient-end) 100%);
+}
+
+.auth-box {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px var(--shadow-heavy);
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-box h2 {
+  text-align: center;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.auth-box input {
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 1rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.auth-box button {
+  padding: 0.75rem;
+  background: var(--brand-gradient-start);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.auth-box button:hover:not(:disabled) {
+  background: var(--brand-gradient-end);
+}
+
+.auth-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-box p {
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--text-secondary);
+}
+
+.auth-box a {
+  color: var(--brand-gradient-start);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c62828;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.auth-box a {
+  color: var(--brand-gradient-start);
+  text-decoration: none;
+}
+
+.auth-box a:hover {
+  text-decoration: underline;
+}
+
+/* ========== ESTILOS AUTENTICACIÓN BIOMÉTRICA ========== */
+
+.biometric-section {
+  margin-bottom: 1.5rem;
+}
+
+.biometric-info {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.biometric-email {
+  display: block;
+  font-weight: 600;
+  color: var(--brand-primary);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.btn-biometric {
+  width: 100%;
+  padding: 1.2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-biometric:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-biometric:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.fingerprint-icon {
+  font-size: 1.8rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 1.5rem 0;
+  color: var(--text-light);
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.divider span {
+  padding: 0 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Configuración biométrica en Dashboard */
+.biometric-config {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px var(--shadow);
+  margin-top: 2rem;
+}
+
+.biometric-config h3 {
+  color: var(--brand-primary);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.biometric-config p {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.biometric-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.status-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #4caf50;
+}
+
+.status-indicator.inactive {
+  background: #999;
+}
+
+.btn-biometric-toggle {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-biometric-enable {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-biometric-enable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.btn-biometric-disable {
+  background: var(--danger);
+  color: white;
+}
+
+.btn-biometric-disable:hover {
+  background: #c62828;
+}
+
+/* ========== RESPONSIVE ========== */
+
+/* TABLETS (768px y menos) */
+@media (max-width: 768px) {
+  .auth-box {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+  
+  .auth-box h2 {
+    font-size: 1.5rem;
+  }
+  
+  .btn-biometric {
+    padding: 1rem;
+    font-size: 1rem;
+  }
+  
+  .fingerprint-icon {
+    font-size: 1.5rem;
+  }
+  
+  .biometric-config {
+    padding: 1.5rem;
+  }
+}
+
+/* MÓVILES (480px y menos) */
+@media (max-width: 480px) {
+  .auth-container {
+    padding: 1rem;
+  }
+  
+  .auth-box {
+    padding: 1.25rem;
+    border-radius: 6px;
+  }
+  
+  .auth-box h2 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+  
+  .auth-box input {
+    padding: 0.65rem;
+    font-size: 0.95rem;
+  }
+  
+  .auth-box button {
+    padding: 0.65rem;
+    font-size: 0.95rem;
+  }
+  
+  .btn-biometric {
+    padding: 0.9rem;
+    font-size: 0.95rem;
+    gap: 0.5rem;
+  }
+  
+  .fingerprint-icon {
+    font-size: 1.3rem;
+  }
+  
+  .divider span {
+    font-size: 0.8rem;
+  }
+  
+  .biometric-email {
+    font-size: 0.9rem;
+  }
+  
+  .biometric-config {
+    padding: 1.25rem;
+  }
+  
+  .biometric-config h3 {
+    font-size: 1.1rem;
+  }
+  
+  .biometric-config p {
+    font-size: 0.9rem;
+  }
+  
+  .btn-biometric-toggle {
+    padding: 0.65rem 1.25rem;
+    font-size: 0.9rem;
+  }
+}
+

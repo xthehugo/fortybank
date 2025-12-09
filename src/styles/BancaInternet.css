@@ -1,0 +1,269 @@
+.banca-internet-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--brand-gradient-start) 0%, var(--brand-gradient-end) 100%);
+}
+
+.banca-internet-box {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px var(--shadow-heavy);
+  width: 100%;
+  max-width: 500px;
+}
+
+.banca-internet-box h2 {
+  text-align: center;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.info-text {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.banca-internet-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+.form-group input {
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 1rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--brand-gradient-start);
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.robot-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.robot-check input {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.robot-check label {
+  cursor: pointer;
+  margin: 0;
+}
+
+.banca-internet-box button {
+  padding: 0.75rem;
+  background: var(--brand-gradient-start);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.banca-internet-box button:hover:not(:disabled) {
+  background: var(--brand-gradient-end);
+}
+
+.banca-internet-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.banca-internet-box p {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-top: 1rem;
+}
+
+.banca-internet-box a {
+  color: var(--brand-gradient-start);
+  text-decoration: none;
+}
+
+.banca-internet-box a:hover {
+  text-decoration: underline;
+}
+
+.error-message {
+  background: #ffebee;
+  color: #c62828;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.success-box {
+  background: #e8f5e9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #4caf50;
+}
+
+.success-box p {
+  color: #2e7d32;
+  margin: 0.5rem 0;
+}
+
+.warning {
+  background: #fff3e0;
+  padding: 0.75rem;
+  border-radius: 4px;
+  color: #f57f17;
+  font-weight: bold;
+}
+
+.tarjeta-info {
+  background: var(--bg-card);
+  padding: 1rem;
+  border-radius: 4px;
+  margin: 1rem 0;
+  border: 2px solid var(--border-color);
+}
+
+.info-item {
+  margin-bottom: 1rem;
+}
+
+.info-item label {
+  font-weight: bold;
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.info-item .value {
+  background: var(--bg-secondary);
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  color: var(--brand-gradient-start);
+  margin: 0;
+  word-break: break-all;
+}
+
+.btn-success {
+  background: var(--success);
+  margin-top: 1rem;
+}
+
+.btn-success:hover {
+  background: #45a049;
+}
+
+/* ========== RESPONSIVE ========== */
+
+/* TABLETS (768px y menos) */
+@media (max-width: 768px) {
+  .banca-internet-box {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+  
+  .banca-internet-box h2 {
+    font-size: 1.5rem;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
+/* MÓVILES (480px y menos) */
+@media (max-width: 480px) {
+  .banca-internet-container {
+    padding: 1rem;
+  }
+  
+  .banca-internet-box {
+    padding: 1.25rem;
+    border-radius: 6px;
+  }
+  
+  .banca-internet-box h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .info-text {
+    font-size: 0.85rem;
+  }
+  
+  .form-group label {
+    font-size: 0.9rem;
+  }
+  
+  .form-group input {
+    padding: 0.65rem;
+    font-size: 0.95rem;
+  }
+  
+  .banca-internet-box button {
+    padding: 0.65rem;
+    font-size: 0.95rem;
+  }
+  
+  .robot-check {
+    font-size: 0.9rem;
+  }
+  
+  .robot-check input {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .tarjeta-info {
+    padding: 0.85rem;
+  }
+  
+  .info-item .value {
+    padding: 0.65rem;
+    font-size: 0.9rem;
+  }
+  
+  .success-box {
+    padding: 1.25rem;
+  }
+  
+  .warning {
+    padding: 0.65rem;
+    font-size: 0.9rem;
+  }
+}
